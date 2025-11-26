@@ -1,0 +1,11 @@
+{
+  ApplicationName = "Memory";
+  ApplicationDescription = "A Simple GNUstep Memory Monitor";
+  ApplicationRelease = "0.1.0";
+  Authors = ("Patrick Cardona"
+            );
+  Copyright = 
+    "Copyright (c) 2025 Patrick Cardona";
+  CopyrightDescription = 
+    "This program is released under the GNU GPL";
+}

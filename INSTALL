@@ -1,0 +1,19 @@
+=== MEMORY ===
+
+Memory needs a GNUstep system with the GNU runtime.
+
+# Sourcing
+
+. /System/Library/Makefiles/GNUstep.sh
+
+# Cleaning
+
+make clean
+
+# Building
+
+make
+
+# Installing
+
+sudo -E make install

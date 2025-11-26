@@ -1,0 +1,18 @@
+{
+    ApplicationDescription = "Memory Monitor";
+    ApplicationIcon = "Memory.tiff";
+    ApplicationName = Memory;
+    ApplicationRelease = "0.1.0";
+    Authors = (
+	"Patrick Cardona"
+    );
+    CFBundleIdentifier = "org.agnostep.Memory";
+    Copyright = "Copyright (C) 2025";
+    CopyrightDescription = "Released under GPL v3+";
+    FullVersionID = "0.1.0";
+    NSExecutable = Memory;
+    NSIcon = "Memory.tiff";
+    NSPrincipalClass = NSApplication;
+    NSRole = Application;
+    URL = "https://github.com/pcardona34/agnostep";
+}
